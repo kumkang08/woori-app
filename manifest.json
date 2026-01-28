@@ -1,0 +1,8 @@
+﻿{
+  "name": "우리WON뱅킹",
+  "short_name": "우리은행",
+  "start_url": "index.html",
+  "display": "standalone",
+  "theme_color": "#0072ce",
+  "background_color": "#ffffff"
+}

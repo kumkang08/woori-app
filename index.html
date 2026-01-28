@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>우리WON뱅킹</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<!-- 로딩 화면 -->
+<div id="loading">
+  <div class="spinner"></div>
+  <p>불러오는 중입니다...</p>
+</div>
+
+<!-- 메인 화면 -->
+<div id="main" style="display:none;">
+  <div class="top-bar main">
+    <span class="title">우리WON뱅킹</span>
+  </div>
+
+  <div class="main-card">
+    <div class="main-name">우리꿈통장</div>
+    <div class="main-amount">0원</div>
+
+    <button class="all-btn" onclick="location.href='accounts.html'">
+      전체계좌조회
+    </button>
+  </div>
+</div>
+
+<script>
+  setTimeout(function () {
+    document.getElementById("loading").style.display = "none";
+    document.getElementById("main").style.display = "block";
+  }, 1000);
+</script>
+
+</body>
+</html>
